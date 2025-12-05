@@ -1,4 +1,9 @@
 function greet(name: string ): string {
+
+    //check laga do 
+    if (typeof name !== "string") {
+        throw new Error("Name must be a string");
+    }
     return `Hello ${name}`;
 }
 
@@ -37,4 +42,21 @@ console.log(greet("lakshay"));
 
 // ts  - > type checkcer hota hai ek mainly 
 // consistency in code is acheieved by ts 
+
+
+
+// TS CODE ->
+//  lexer  ->
+//  parser(->ast) ->
+//  binder(ast-> binder -> ( bindermakes all this -> symbol table , parent pointer , flow nodes )) ->
+//   -> checker(har ek functio har ek code we check data types changed or not ,, short circuit ,, syntax check hota hai mainly ) ->
+//   -> emitter(files generatee hoti hai isse or then strip krta hai isse  remove extra things to convert to js ) ->
+//  -> JS CODE
+
+// lexer -> tokenize the code// semicolon miss krdia ya and all 
+// parser -> parse the code// syntax tree banta hai
+// abstract syntax tree banata hai 
+// binder -> bind the code
+// checker -> check the code
+// emitter -> emit the code 
 
